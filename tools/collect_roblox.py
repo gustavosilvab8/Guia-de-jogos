@@ -8,7 +8,7 @@ Saída: <out>/<jogo>/pages.json e <out>/<jogo>/roblox.json  (gravado na branch r
 import json, os, sys, time, urllib.parse, urllib.request
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "roblox-data"
-UA = "GuiaDeJogosBot/1.0 (app pessoal de guia; github.com/diegoalves8/Guia-de-jogos)"
+UA = "GuiaDeJogosBot/1.0 (app pessoal de guia; github.com/gustavosilvab8/Guia-de-jogos)"
 
 GAMES = {
     "evomon": {"wikis": ["evomon.fandom.com", "evomon-roblox.fandom.com", "roblox-evomon.fandom.com", "evomonroblox.fandom.com", "evomon-wiki.fandom.com"],

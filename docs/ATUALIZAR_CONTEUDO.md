@@ -14,7 +14,7 @@ Fica em `app/build.gradle.kts`:
 
 ```kotlin
 buildConfigField("String", "REMOTE_CONTENT_BASE_URL",
-    "\"https://raw.githubusercontent.com/diegoalves8/Guia-de-jogos/main/app/src/main/assets/content/\"")
+    "\"https://raw.githubusercontent.com/gustavosilvab8/Guia-de-jogos/main/app/src/main/assets/content/\"")
 ```
 
 O app busca `<URL>games.json` e `<URL>games/<id>.json`.

@@ -10,7 +10,7 @@ SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/rd"
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 CONTENT = os.path.join(ROOT, "app", "src", "main", "assets", "content")
 MEDIA = os.path.join(ROOT, "media", "roblox")
-RAW = "https://raw.githubusercontent.com/diegoalves8/Guia-de-jogos/main/media/roblox"
+RAW = "https://raw.githubusercontent.com/gustavosilvab8/Guia-de-jogos/main/media/roblox"
 TODAY = "2026-11-07"
 
 

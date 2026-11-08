@@ -9,7 +9,7 @@ Roda no GitHub Actions (workflow "Wiki Sync"). Salva em wiki-data/:
 import json, os, re, sys, time, urllib.parse, urllib.request
 
 API = "https://dandys-world-robloxhorror.fandom.com/api.php"
-UA = "GuiaDeJogosBot/1.0 (app pessoal de guia; github.com/diegoalves8/Guia-de-jogos)"
+UA = "GuiaDeJogosBot/1.0 (app pessoal de guia; github.com/gustavosilvab8/Guia-de-jogos)"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "wiki-data"
 os.makedirs(f"{OUT}/raw", exist_ok=True)
 os.makedirs(f"{OUT}/img", exist_ok=True)

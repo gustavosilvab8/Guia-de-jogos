@@ -23,11 +23,11 @@ android {
         // Deixe "" para usar somente o conteúdo embutido no app.
         // Veja docs/ATUALIZAR_CONTEUDO.md.
         // Repositório usado para procurar versões novas do app (GitHub Releases).
-        buildConfigField("String", "UPDATE_REPO", "\"diegoalves8/Guia-de-jogos\"")
+        buildConfigField("String", "UPDATE_REPO", "\"gustavosilvab8/Guia-de-jogos\"")
         buildConfigField(
             "String",
             "REMOTE_CONTENT_BASE_URL",
-            "\"https://raw.githubusercontent.com/diegoalves8/Guia-de-jogos/main/app/src/main/assets/content/\""
+            "\"https://raw.githubusercontent.com/gustavosilvab8/Guia-de-jogos/main/app/src/main/assets/content/\""
         )
     }
 

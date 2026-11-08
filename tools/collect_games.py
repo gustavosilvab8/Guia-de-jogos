@@ -6,7 +6,7 @@ Saída: <out>/<jogo>/...  (gravado na branch game-data)
 import json, os, re, sys, time, urllib.parse, urllib.request
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "game-data"
-UA = "GuiaDeJogosBot/1.0 (app pessoal de guia; github.com/diegoalves8/Guia-de-jogos)"
+UA = "GuiaDeJogosBot/1.0 (app pessoal de guia; github.com/gustavosilvab8/Guia-de-jogos)"
 
 def fetch(url, tries=3):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
