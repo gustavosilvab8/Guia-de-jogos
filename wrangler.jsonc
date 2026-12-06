@@ -1,0 +1,11 @@
+{
+  // Site web (PWA) do Guia de Jogos hospedado na Cloudflare (Workers + arquivos estáticos).
+  // Equivale ao antigo netlify.toml: publica a pasta "web".
+  // A pasta web/content é gerada no build (veja o "Build command" no README).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "guia-de-jogos",
+  "compatibility_date": "2026-12-06",
+  "assets": {
+    "directory": "./web"
+  }
+}
