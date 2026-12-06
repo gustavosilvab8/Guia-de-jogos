@@ -47,6 +47,21 @@ O que muda no carro:
 
 > ⚠️ Use o app com o carro parado ou pelo passageiro.
 
+## ☁️ Site web na Cloudflare
+
+A versão web (PWA da pasta `web/`) é publicada na Cloudflare como Worker com arquivos estáticos (`wrangler.jsonc` + `web/_headers`).
+
+No painel da Cloudflare: **Workers & Pages → Create → Import a repository** → escolha este repositório e use:
+
+| Campo | Valor |
+|---|---|
+| Build command | `mkdir -p web/content && cp -r app/src/main/assets/content/* web/content/` |
+| Deploy command | `npx wrangler deploy` (padrão) |
+| Root directory | `/` |
+| Production branch | `main` |
+
+Cada push na `main` publica o site de novo. O nome do Worker precisa ser `guia-de-jogos` (o mesmo do `wrangler.jsonc`).
+
 ## 🛠️ Build local (opcional)
 
 Requisitos: Android Studio (Ladybug ou mais novo) ou JDK 17 + Android SDK 35.
